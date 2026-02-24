@@ -1,0 +1,30 @@
+{
+  "name": "movie-library-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@react-spring/web": "^10.0.3",
+    "axios": "^1.6.2",
+    "framer-motion": "^12.34.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-easy-crop": "^5.5.6",
+    "react-intersection-observer": "^10.0.3",
+    "react-particles": "^2.12.2",
+    "react-router-dom": "^6.21.0",
+    "tsparticles": "^3.9.1",
+    "tsparticles-slim": "^2.12.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.8"
+  }
+}
